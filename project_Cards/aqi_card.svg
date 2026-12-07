@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title">
+<title id="title">Pearls AQI Predictor</title>
+<rect width="960" height="520" fill="#10132d"/>
+<circle cx="820" cy="80" r="220" fill="#43358a" opacity=".44"/>
+<rect x="66" y="68" width="828" height="384" rx="32" fill="#191b39" stroke="#7274cf" stroke-width="2"/>
+<g font-family="system-ui, sans-serif">
+<text x="112" y="141" fill="#b9b5ff" font-size="22" letter-spacing="3">LAHORE AIR QUALITY</text>
+<text x="112" y="218" fill="#fff" font-size="51" font-weight="700">Pearls AQI Predictor</text>
+<text x="113" y="264" fill="#c7cedf" font-size="25">AQI and PM2.5 forecast horizons</text>
+<g font-size="29" font-weight="700" text-anchor="middle" fill="#f1f0ff">
+<rect x="112" y="313" width="210" height="72" rx="14" fill="#343363"/>
+<rect x="375" y="313" width="210" height="72" rx="14" fill="#343363"/>
+<rect x="638" y="313" width="210" height="72" rx="14" fill="#343363"/>
+<text x="217" y="358">24 hours</text><text x="480" y="358">48 hours</text><text x="743" y="358">72 hours</text>
+</g></g></svg>
