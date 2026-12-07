@@ -82,8 +82,8 @@
         <div class="stats-bar glass-panel">
             <div class="stat-box">
                 <i class="fa-solid fa-graduation-cap stat-icon"></i>
-                <div class="stat-number">3.75</div>
-                <div class="stat-label">CGPA (6th Sem)</div>
+                <div class="stat-number">3.76</div>
+                <div class="stat-label">CGPA / 4.00</div>
             </div>
             <div class="stat-box">
                 <i class="fa-solid fa-cubes stat-icon"></i>
@@ -193,7 +193,7 @@
                     <div class="timeline-title">Bachelor's in Computer Science</div>
                     <div class="timeline-subtitle">The Superior University, Lahore</div>
                     <ul>
-                        <li>Currently in 6th semester with a competitive CGPA of 3.75.</li>
+                        <li>Final-year BS Computer Science student with a 3.76/4.00 CGPA.</li>
                         <li>Core focus: Machine Learning, Advanced Deep Learning, Data Structures, and Software Design.</li>
                     </ul>
                     <div class="project-techs">
@@ -231,6 +231,7 @@
         
         <div class="projects-filters">
             <button class="filter-btn active" data-filter="all">All Systems</button>
+            <button class="filter-btn" data-filter="mlops">Machine Learning &amp; MLOps</button>
             <button class="filter-btn" data-filter="agents">Multi-Agent &amp; GenAI</button>
             <button class="filter-btn" data-filter="cv">Deep Learning &amp; CV</button>
             <button class="filter-btn" data-filter="rag">RAG &amp; Chatbots</button>
@@ -238,6 +239,33 @@
         
         <div class="projects-container-wrapper">
             <div class="projects-grid">
+                <!-- Featured project -->
+                <div class="project-card glass-panel" data-category="mlops" data-id="aqi">
+                    <div class="project-img-wrapper">
+                        <img src="./project_Cards/aqi_card.svg" alt="Pearls AQI Predictor: 24-, 48-, and 72-hour forecast horizons">
+                        <div class="project-overlay">
+                            <a href="https://github.com/ranazain9/Pearls-AQI-Predictor" target="_blank" class="project-overlay-btn" aria-label="Pearls AQI Predictor GitHub repository"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-techs">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">XGBoost</span>
+                            <span class="tech-tag">Hopsworks</span>
+                            <span class="tech-tag">GitHub Actions</span>
+                        </div>
+                        <h4>Pearls AQI Predictor</h4>
+                        <p>Forecasts Lahore’s air quality up to 72 hours ahead. Automated hourly predictions and daily model retraining. The published benchmark reports 0.84 test R² at 24 hours.</p>
+                        <div class="project-github-stats">
+                            <span><i class="fa-solid fa-code"></i> Python</span>
+                        </div>
+                        <div class="project-card-footer">
+                            <a href="https://github.com/ranazain9/Pearls-AQI-Predictor" target="_blank" class="project-link">Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <button class="btn-project-detail" data-id="aqi"><i class="fa-solid fa-magnifying-glass-plus"></i> Quick View</button>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Project 1 -->
                 <div class="project-card glass-panel" data-category="agents" data-id="navigator">
                     <div class="project-img-wrapper">
@@ -257,8 +285,6 @@
                         <p>Designed a multi-agent orchestration via CrewAI using GPT-5 models for task decomposition, GitHub/Kaggle code synthesis, and automated progress charting during research workflows.</p>
                         
                         <div class="project-github-stats">
-                            <span><i class="fa-solid fa-star"></i> 32 Stars</span>
-                            <span><i class="fa-solid fa-code-branch"></i> 14 Forks</span>
                             <span><i class="fa-solid fa-code"></i> Python</span>
                         </div>
                         
@@ -274,7 +300,7 @@
                     <div class="project-img-wrapper">
                         <img src="./project_Cards/addiction_card.png" alt="Anti-Short video screenshot">
                         <div class="project-overlay">
-                            <a href="https://github.com/ranazain9" target="_blank" class="project-overlay-btn" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://github.com/ranazain9/AI-Powered-Anti-Short-Video-Addiction-Assistant" target="_blank" class="project-overlay-btn" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
                         </div>
                     </div>
                     <div class="project-content">
@@ -287,13 +313,11 @@
                         <p>Contributed to creating custom behavior log tracking models and conversational reinforcement learning agents that encourage mindfully exiting short-form media loops with positive nudges.</p>
                         
                         <div class="project-github-stats">
-                            <span><i class="fa-solid fa-star"></i> 18 Stars</span>
-                            <span><i class="fa-solid fa-code-branch"></i> 6 Forks</span>
                             <span><i class="fa-solid fa-code"></i> Python</span>
                         </div>
                         
                         <div class="project-card-footer">
-                            <a href="https://github.com/ranazain9" target="_blank" class="project-link">Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://github.com/ranazain9/AI-Powered-Anti-Short-Video-Addiction-Assistant" target="_blank" class="project-link">Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                             <button class="btn-project-detail" data-id="addiction"><i class="fa-solid fa-magnifying-glass-plus"></i> Quick View</button>
                         </div>
                     </div>
@@ -318,8 +342,6 @@
                         <p>Engineered an end-to-end medical vision model with YOLOv8. Preprocesses raw blood smear slide captures, extracts localized cell properties, and registers rapid classifications for diagnostic labs.</p>
                         
                         <div class="project-github-stats">
-                            <span><i class="fa-solid fa-star"></i> 45 Stars</span>
-                            <span><i class="fa-solid fa-code-branch"></i> 18 Forks</span>
                             <span><i class="fa-solid fa-code"></i> Python</span>
                         </div>
                         
@@ -335,7 +357,7 @@
                     <div class="project-img-wrapper">
                         <img src="./project_Cards/youtube_chatbot_card.png" alt="YouTube Chatbot screenshot">
                         <div class="project-overlay">
-                            <a href="https://github.com/ranazain9" target="_blank" class="project-overlay-btn" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://github.com/ranazain9/Gen-AI/tree/main/youtube_chatbot" target="_blank" class="project-overlay-btn" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
                         </div>
                     </div>
                     <div class="project-content">
@@ -349,13 +371,11 @@
                         <p>Designed a Retrieval-Augmented Generation context query interface that ingests multi-language YouTube transcripts, parses embeddings into a local FAISS index, and provides semantic prompt answers.</p>
                         
                         <div class="project-github-stats">
-                            <span><i class="fa-solid fa-star"></i> 28 Stars</span>
-                            <span><i class="fa-solid fa-code-branch"></i> 11 Forks</span>
                             <span><i class="fa-solid fa-code"></i> Python</span>
                         </div>
                         
                         <div class="project-card-footer">
-                            <a href="https://github.com/ranazain9" target="_blank" class="project-link">Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://github.com/ranazain9/Gen-AI/tree/main/youtube_chatbot" target="_blank" class="project-link">Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                             <button class="btn-project-detail" data-id="ytbot"><i class="fa-solid fa-magnifying-glass-plus"></i> Quick View</button>
                         </div>
                     </div>
@@ -379,8 +399,6 @@
                         <p>Developed an AI chatbot evaluating textual indicators to estimate mood, generating conversational responses matched with tailored quotes and curated media playlists dynamically.</p>
                         
                         <div class="project-github-stats">
-                            <span><i class="fa-solid fa-star"></i> 21 Stars</span>
-                            <span><i class="fa-solid fa-code-branch"></i> 8 Forks</span>
                             <span><i class="fa-solid fa-code"></i> Python</span>
                         </div>
                         
@@ -679,14 +697,6 @@
                     <img id="modal-img" class="project-modal-img" src="" alt="Project Detailed View">
                     <div class="modal-stats-card">
                         <div>
-                            <div id="modal-stat-stars" class="modal-stat-value"></div>
-                            <div class="modal-stat-label">GitHub Stars</div>
-                        </div>
-                        <div>
-                            <div id="modal-stat-forks" class="modal-stat-value"></div>
-                            <div class="modal-stat-label">GitHub Forks</div>
-                        </div>
-                        <div>
                             <div id="modal-stat-lang" class="modal-stat-value"></div>
                             <div class="modal-stat-label">Language</div>
                         </div>
@@ -710,10 +720,6 @@
         </div>
     </div>
 
-<<<<<<< HEAD
-</body>
-</html>
-=======
     <!-- Floating ZainBot Agent -->
     <div id="zainbot-trigger" class="glass-panel">
         <i class="fa-solid fa-brain"></i>
@@ -751,4 +757,3 @@
 
 </body>
 </html>
->>>>>>> 462d94a7b94a4f94e7389bf8076b2581c969bf5a

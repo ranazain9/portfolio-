@@ -446,14 +446,27 @@ document.addEventListener("DOMContentLoaded", function () {
     // 11. INTERACTIVE GLASS DETAILED MODAL SYSTEM (DATABASE MAPPING)
     // -----------------------------------------------------------------
     const projectDetailsDB = {
+        aqi: {
+            title: "Pearls AQI Predictor",
+            category: "Machine Learning & MLOps",
+            description: "A Lahore air-quality forecasting pipeline that predicts AQI and PM2.5 at 24, 48, and 72 hours, with automated data refresh and retraining.",
+            image: "./project_Cards/aqi_card.svg",
+            language: "Python",
+            bullets: [
+                "Used GitHub Actions and Hopsworks for hourly data ingestion and inference, plus daily retraining.",
+                "Benchmarked models at three horizons; XGBoost’s published 24-hour test R² was 0.84.",
+                "Built web and Streamlit dashboards and included SHAP feature explanations."
+            ],
+            github: "https://github.com/ranazain9/Pearls-AQI-Predictor"
+        },
         navigator: {
             title: "AI Knowledge Navigator",
             category: "Agents & GenAI Orchestrator",
             description: "A highly complex, production-grade autonomous information crawler and task decomposition system designed to accelerate hackathon development. Orchestrates specialized multi-agent subroutines retrieving key data directly across StackOverflow, GitHub repositories, arXiv publications, and Kaggle datasets concurrently.",
             image: "./project_Cards/navigator_card.png",
-            stars: "32 Stars",
-            forks: "14 Forks",
-            language: "Python 100%",
+
+
+            language: "Python",
             bullets: [
                 "Configured multi-agent task structures using CrewAI for autonomous role assignments, scraping, and evaluation.",
                 "Engineered RAG pipelines utilizing embeddings and direct semantic vector scoring to find relevant papers.",
@@ -467,25 +480,25 @@ document.addEventListener("DOMContentLoaded", function () {
             category: "Reinforcement Learning & NLP",
             description: "An AI-powered digital wellness assistant that aims to reduce short-form video dopamine addiction loops. Instead of enforcing rigid blocks, it employs deep sentiment analysis and empathetic AI interventions to gently guide users toward mindful, screen-free activities.",
             image: "./project_Cards/addiction_card.png",
-            stars: "18 Stars",
-            forks: "6 Forks",
-            language: "Python 100%",
+
+
+            language: "Python",
             bullets: [
                 "Collaborated on reinforcement learning models designed to monitor behavior patterns and trigger soft-nudge agents.",
                 "Authored stateful conversational pipelines delivering warm guidance and support in high-stress scrolling loops.",
                 "Built digital health score cards inside a responsive client dashboard to display metrics dynamically.",
                 "Configured attention-control parameters that prompt healthy, offline activities (e.g. CS50 puzzles, outdoor sports)."
             ],
-            github: "https://github.com/ranazain9"
+            github: "https://github.com/ranazain9/AI-Powered-Anti-Short-Video-Addiction-Assistant"
         },
         blood: {
             title: "AI Blood Group Detection & smear classifier",
             category: "Deep Learning & Computer Vision",
             description: "An automated clinical diagnostic application combining image filtering pipelines with the advanced YOLOv8 object detection model. Classifies cellular agglutination patterns inside raw clinical smears to establish rapid blood group results, cutting standard laboratory processing times.",
             image: "./project_Cards/blood1.png",
-            stars: "45 Stars",
-            forks: "18 Forks",
-            language: "Python 92%",
+
+
+            language: "Python",
             bullets: [
                 "Trained customized deep YOLOv8 classification layers on high-resolution clinical smear microscopic slide snapshots.",
                 "Configured custom OpenCV preprocessing matrices optimizing color balance, edge thresholds, and blood cells isolation.",
@@ -499,25 +512,25 @@ document.addEventListener("DOMContentLoaded", function () {
             category: "Large Language Models & Vector DB",
             description: "A secure Retrieval-Augmented Generation chatbot allowing conversational interactions over video files. Extracting raw transcripts across multiple languages, it segments descriptions into dense vector embeddings stored inside high-speed indexing databases.",
             image: "./project_Cards/youtube_chatbot_card.png",
-            stars: "28 Stars",
-            forks: "11 Forks",
-            language: "Python 100%",
+
+
+            language: "Python",
             bullets: [
                 "Parsed long-form transcripts utilizing LangChain document chunking algorithms and recursive regex split boundaries.",
                 "Engineered vector index architectures using local FAISS repositories and HuggingFace semantic models.",
                 "Built localized query caches to speed up response rates and reduce API token overhead.",
                 "Created resilient language fallback controllers to handle non-English video transcriptions securely."
             ],
-            github: "https://github.com/ranazain9"
+            github: "https://github.com/ranazain9/Gen-AI/tree/main/youtube_chatbot"
         },
         emotion: {
             title: "EmotiChat Mood Bot",
             category: "Natural Language Processing (NLP)",
             description: "A smart NLP chatbot designed to gauge text emotion signals dynamically. It offers real-time emotional classifications, conversational responses, and playlists to improve user mental health.",
             image: "./project_Cards/emotichat_card.png",
-            stars: "21 Stars",
-            forks: "8 Forks",
-            language: "Python 85%",
+
+
+            language: "Python",
             bullets: [
                 "Trained sentiment model arrays detecting underlying anxiety, happiness, frustration, and sadness states.",
                 "Configured third-party API hooks pulling customized songs and motivational quotes depending on diagnosed mood logs.",
@@ -540,8 +553,8 @@ document.addEventListener("DOMContentLoaded", function () {
             if (data && modalOverlay) {
                 // Populate Modal Data
                 document.getElementById("modal-img").src = data.image;
-                document.getElementById("modal-stat-stars").innerText = data.stars;
-                document.getElementById("modal-stat-forks").innerText = data.forks;
+
+
                 document.getElementById("modal-stat-lang").innerText = data.language;
                 document.getElementById("modal-title").innerText = data.title;
                 document.getElementById("modal-category").innerText = data.category;
